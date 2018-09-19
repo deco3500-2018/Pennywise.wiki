@@ -1,4 +1,40 @@
 # Low fidelity prototype
+### Installing Puzzle-Pay extension to Chrome browser
+![Install Extenstion](https://i.imgur.com/XPQhmxy.png)
+
+### Sign up when installing Puzzle-Pay extension
+![Sign Up](https://i.imgur.com/aEdkHMB.png)
+
+### Buying items from ECommerce websites
+![Amazon](https://i.imgur.com/GrHVFeG.png)
+
+### Redirected to Puzzle Pay
+![Puzzle Pay Screen](https://i.imgur.com/dJDb3Gs.png)
+
+### Adding Observer e-mail to the puzzle
+![Add E-mail](https://i.imgur.com/3geqjnA.png)
+
+### Settings screen to add or remove e-mails
+![Settings Screen](https://i.imgur.com/dV0MIGe.png)
+
+### Puzzle Screen
+![Begin Puzzle](https://i.imgur.com/tWmNdX4.png)
+
+### Observer receives an e-mail
+![Observer e-mail](https://i.imgur.com/w6Xf7qV.png)
+
+### User insert the Secret Code
+![Insert pin](https://i.imgur.com/8rNrPGm.png)
+
+### The Puzzle
+![Puzzle](https://i.imgur.com/mnECRQ3.png)
+
+### User answers the puzzle
+![Puzzle answer](https://i.imgur.com/8XeQ342.png)
+
+### User finished the puzzle
+![Puzzle pay finished](https://i.imgur.com/2vdgj52.png)
+
 ## User Testing
 
 **Insights Gained**
