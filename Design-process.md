@@ -60,7 +60,9 @@
 ### User Testing
 
 # Prototype Iteration 2
+
 ## Prototype Design Improvement
+
 ### Installing Puzzle Pay for the First Time
 #### Puzzle Pay Chrome Extension Web Page
 ![](https://i.imgur.com/46WggfS.png)
@@ -71,5 +73,30 @@ After Puzzle Pay has been installed, the user will be redirected to a sign-up pa
 #### Tutorial Page
 ![](https://i.imgur.com/XpoeIi5.png)
 The user will access this page directly after they logged in for the first time. This page consists of explanation on how puzzle pay works, and how to use the Puzzle Pay extension. User can also access this page by clicking the help button when they are using the Puzzle Pay extension.
-### Buying 
-![](
+
+### Buying items
+#### User Checkouts on an E-Commerce Website
+![](https://i.imgur.com/BQ8HrZe.png)
+Puzzle Pay will detect the user if they clicked the checkout button. For example, the above picture shows that the user is currently buying items on Amazon. When the user clicked "Proceed to Checkout", Puzzle Pay will copy the cart items data, and the total amount data.
+
+#### Puzzle Pay opens
+![](https://i.imgur.com/g3T2BR6.png)
+Puzzle Pay will automatically close the previous tab and opens a new Puzzle Pay tab. In order to buy the items, the user needs to go through the puzzle process. Puzzle Pay will show the item cart list, and the total amount that the user needs to pay. Puzzle Pay will ask the user for an Observer email in order to continue the application flow. 
+
+#### Puzzle Page and E-mail to Observer
+![](https://i.imgur.com/F8Cu4mM.png)
+After the user inputs an Observer email, the page will be redireted to a puzzle page. In order to solve this puzzle, the user needs to contact the observer to obtain the solution.
+![](https://i.imgur.com/dia4AHX.png)
+The Observer will receive an e-mail that consists of the user's cart item lists, and the total amount that the User needs to pay. The e-mail will remind the Observer that the User is using Puzzle Pay to control their spending habit. Therefore, the User needs to convince the Observer to give them the solution to the puzzle
+
+#### Puzzle finished
+![](https://i.imgur.com/9xWQiOY.png)
+After the User manages to retrieve the solution from the Observer. The User needs to input the correct solution in order to continue the application flow
+
+#### User Decides Whether They Still Needs The Item or Not
+![](https://i.imgur.com/aMw0mIE.png)
+At this page, the User needs to decide whether they still need the item or not. If the User decides to buy the items, Puzzle Pay will automatically close and the user can proceed to checkout. But, if the User decides to choose No, Puzzle Pay will automatically close with no further actions.
+
+# Prototype Iteration 3
+## Planning for future
+![](https://i.imgur.com/YNV6afo.jpg)
