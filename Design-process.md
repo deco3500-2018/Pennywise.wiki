@@ -1,5 +1,4 @@
 # Prototype Iteration 1
----
 ## Low fidelity prototype
 #### Installing Puzzle-Pay extension to Chrome browser
 ![Install Extenstion](https://i.imgur.com/XPQhmxy.png)
