@@ -58,3 +58,18 @@
 ![41](https://i.imgur.com/kdsCiMO.png)
 
 ### User Testing
+
+# Prototype Iteration 2
+## Prototype Design Improvement
+### Installing Puzzle Pay for the First Time
+#### Puzzle Pay Chrome Extension Web Page
+![](https://i.imgur.com/46WggfS.png)
+User can install the Puzzle Pay extension by opening the [Puzzle Pay's Chrome Web Store Page](https://chrome.google.com/webstore/detail/puzzle-pay/gelfhbdlgbhbjgkoppmpmhnebmjnegen). The page consists of screenshots and short overview of what Puzzle Pay is and why should people use Puzzle Pay. By clicking the "Add to Chrome" button, user can install Puzzle Pay.
+#### Signing Up to Use Puzzle Pay
+![](https://i.imgur.com/ZE4iUdP.png)
+After Puzzle Pay has been installed, the user will be redirected to a sign-up page. The user needs to be logged in first in order to use Puzzle Pay. From this page, the user can create a new account or Log In to an existing account. 
+#### Tutorial Page
+![](https://i.imgur.com/XpoeIi5.png)
+The user will access this page directly after they logged in for the first time. This page consists of explanation on how puzzle pay works, and how to use the Puzzle Pay extension. User can also access this page by clicking the help button when they are using the Puzzle Pay extension.
+### Buying 
+![](
