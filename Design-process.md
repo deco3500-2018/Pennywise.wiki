@@ -60,8 +60,49 @@
 ### User Testing
 
 # Prototype Iteration 2
+## Prototype Design Improvement (Low-Fidelity Prototype)
+### Puzzle Pay on the Chrome Web-Store
+![](https://ibb.co/f9Xkyp)
+Installing the Puzzle Pay on the Google Chrome
 
-## Prototype Design Improvement
+### User Signing-up to the Web-Chrome Extension
+![](https://ibb.co/iczyJp)
+
+### First Puzzle Pay information page
+![](https://ibb.co/fyxJJp)
+
+### User checking the cart out on the Amazon
+![](https://ibb.co/ko5ijU)
+By clicking on the checkout button, user is redirected to the Puzzle Pay Web-Page
+
+### First Barrier, Comparison I
+![](https://ibb.co/dWmpPU)
+
+### First Barrier, Comparison II
+![](https://ibb.co/joub4U)
+
+### First Barrier, Comparison III
+![](https://ibb.co/gVmZr9)
+
+### Second Barrier, Puzzle I
+![](https://ibb.co/ibDfW9)
+
+### The Observer get an email from Puzzle Pay
+![](https://ibb.co/gGysdp)
+The observer got the key answers to solve the user puzzle
+
+### Second Barrier, Puzzle II
+![](https://ibb.co/dTWZr9)
+The user filled out the puzzle after communicating with the observer
+
+### A reminder in the form of story to the user
+![](https://ibb.co/kGw0W9)
+User can pick Yes to come back to Amazon or No to close the Amazon
+
+
+
+
+## Prototype Design Improvement (High-Fidelity Prototype)
 
 ### Installing Puzzle Pay for the First Time
 #### Puzzle Pay Chrome Extension Web Page
