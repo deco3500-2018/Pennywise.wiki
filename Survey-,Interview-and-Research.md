@@ -1,4 +1,8 @@
-# Survey and Interview
+# Survey, Interview and Research
+
+# Research
+
+# Survey
 
 **Survey Link Response**: https://docs.google.com/forms/d/1mmqjebTvIBXiA2Ffe5LrNsxnL52WF37pXRv_49SsYUk/edit#responses
 
@@ -41,7 +45,7 @@ The survey was conducted on the **_19th of September 2018_** where it was respon
 
 ![Imgur](https://i.imgur.com/j1gf1BP.png)
 
-
+# Interview
 
 **Survey Link Response**: 
 https://shopping-addiction.supportgroups.com/
