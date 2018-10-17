@@ -4,7 +4,10 @@
 
 ### The survey 1 result (ends to 19/9/2018, 20 responses):
 
-# Summary of the Survey and Interview
+# Summary of the Survey 
+
+***
+
 ## Keypoints
 
 ![Imgur](https://i.imgur.com/bYOQQn7.png)
@@ -32,6 +35,13 @@
 ![Imgur](https://i.imgur.com/j1gf1BP.png)
 
 ## Interview Data: Phone-conducted Interview with Allan Converse (GSO at Debtors Anonymous)
+
+# Summary of the Interview
+
+***
+
+## Keypoints
+
 Date/Time: September 28 - 9:42am
 D = Dylan, A = Allan.
 
