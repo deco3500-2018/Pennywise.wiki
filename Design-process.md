@@ -58,6 +58,7 @@
 ![41](https://i.imgur.com/kdsCiMO.png)
 
 ### User Testing
+soon
 
 # Prototype Iteration 2
 ## Prototype Design Improvement (Low-Fidelity Prototype)
@@ -66,7 +67,7 @@
 Installing the Puzzle Pay on the Google Chrome
 
 ### User Signing-up to the Web-Chrome Extension
-![](https://ibb.co/iczyJp)
+![](https://image.ibb.co/ko9LW9/Sign-Up.png)
 
 ### First Puzzle Pay information page
 ![](https://ibb.co/fyxJJp)
