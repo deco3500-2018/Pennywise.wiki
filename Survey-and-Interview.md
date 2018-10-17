@@ -69,45 +69,45 @@ D = Dylan, A = Allan.
 
 
 
-D: How long have you been working with Debtors Anonymous?
+**D: How long have you been working with Debtors Anonymous?**
 
 A: I would say, probably over ten years now.
 
-D: What does DA (Debtors Anonymous) do? What's their purpose?
+**D: What does DA (Debtors Anonymous) do? What's their purpose?**
 
 A: Our organisation has a heavy focus on helping those who have suffered from debt usually caused by bad financial decisions.
 
-D: Would you say that these includes people that are shopping addicts or compulsive shoppers?
+**D: Would you say that these includes people that are shopping addicts or compulsive shoppers?**
 
 A: Ah yes, a lot of our clients are now diagnosed shopping addicts who I guess you could classify as being compulsive shoppers during that period where they started creating debt.
 
-D: Which groups would you say are the most affected?
+**D: Which groups would you say are the most affected?**
 
 A: Most of the people who come into our organisation are predominantly females either in their 20's or 40's.
 
-D: Ok, uh how does each group you noted impact those around them? Is there a major difference in the impact that 20 year olds have as compared to 40 year olds?
+**D: Ok, uh how does each group you noted impact those around them? Is there a major difference in the impact that 20 year olds have as compared to 40 year olds?**
 
 A: Fundamentally the problem is the same but yeah the impact that each group has on their families and others around them is quite different. For instance the younger groups tend to use money that is either their parents or friends until they are cut off and then put themselves into debt. This often causes rifts with families and friends and has a major impact on the future of the person. Whilst the older groups often tend to perform these actions, such as compulsive spending, behind theirs families back. This can often have a lot of negative impact on the relationships and has often led to a divorce.
 
-D: How do you think people get themselves into these situations?
+**D: How do you think people get themselves into these situations?**
 
 A: One of the major causes I think is a lack of self-control. When people lack the ability to control their behaviour they often perform actions without considering the impact it will have on the people around them.
 
 A: I think another problem can be the current situation of the person in question. I remember a case of a young girl who had acquired a huge debt from a shopping addiction after experiencing trauma brought up by her parent's divorce.
 
-D: So you're saying she became a shopping addict because her parents were getting a divorce?
+**D: So you're saying she became a shopping addict because her parents were getting a divorce?**
 
 A: Yeah, it was her way of rebelling in a way against her parents but it had a major impact on her life.
 
-D: Are there any major causes?
+**D: Are there any major causes?**
 
 A: I would say the other major cause is a lack of support for the people who have put themselves into these situations. There aren't many programs that help people in the early stages of these problems or help prevent them for escalating their issues.
 
-D: So you think there should be more preventative measures in place?
+**D: So you think there should be more preventative measures in place?**
 
 A: Yeah I think that would help from progressing the issue further.
 
-D: So you mentioned some cases earlier but are there any notable cases?
+**D: So you mentioned some cases earlier but are there any notable cases?**
 
 A: Well besides the young girl and the divorce there was another case with a older lady who had her entire life changes because of a shopping addiction.
 
