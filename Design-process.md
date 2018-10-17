@@ -57,9 +57,6 @@
 
 ![41](https://i.imgur.com/kdsCiMO.png)
 
-### User Testing
-soon
-
 # Prototype Iteration 2
 ## Prototype Design Improvement (Low-Fidelity Prototype)
 ### Puzzle Pay on the Chrome Web-Store
