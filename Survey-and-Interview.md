@@ -4,6 +4,9 @@
 
 ### The survey 1 result (ends to 19/9/2018, 20 responses):
 
+# Summary of the Survey and Interview
+## Keypoints
+
 ![Imgur](https://i.imgur.com/bYOQQn7.png)
 
 ![Imgur](https://i.imgur.com/ZcPfurB.png)
