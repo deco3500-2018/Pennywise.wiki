@@ -62,7 +62,7 @@
 # Prototype Iteration 2
 ## Prototype Design Improvement (Low-Fidelity Prototype)
 ### Puzzle Pay on the Chrome Web-Store
-![](https://ibb.co/f9Xkyp)
+![](https://imgur.com/a/yeAvQp1)
 Installing the Puzzle Pay on the Google Chrome
 
 ### User Signing-up to the Web-Chrome Extension
