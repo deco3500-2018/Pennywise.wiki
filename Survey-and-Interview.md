@@ -45,7 +45,7 @@ The survey was conducted on the **_19th of September 2018_** where it was respon
 
 ## Summary of the Interview
 
-Based on the brainstorm session conducted, it is thought that the user of the product is the person who realize that they have a problem with spending impulsively. In order to get an insight from the person who realize their problem, an interview is conducted with the GSO of _**https://shopping-addiction.supportgroups.com/ **_ (Debtors Anonymous Support Group). Continuing from the previous research method, the type of people that are involved with shopping addiction and compulsive shopping are in the age of 20's to 40's. It is reasonable to pick a user who is in the range of 20's considering the survey and the interview result data and its impact that it has with the _Impulse Spending _ behavior. Moreover, reading a story that is related on targeted user problem is needed, because it acts as a barrier that would prevent them from shopping irresponsibly. 
+Based on the brainstorm session conducted, it is thought that the user of the product is the person who realize that they have a problem with spending impulsively. In order to get an insight from the person who realize their problem, an interview is conducted with the GSO of _**https://shopping-addiction.supportgroups.com/**_ (Debtors Anonymous Support Group). Continuing from the previous research method, the type of people that are involved with shopping addiction and compulsive shopping are in the age of 20's to 40's. It is reasonable to pick a user who is in the range of 20's considering the survey and the interview result data and its impact that it has with the _Impulse Spending _ behavior. Moreover, reading a story that is related on targeted user problem is needed, because it acts as a barrier that would prevent them from shopping irresponsibly. 
 
 ***
 
@@ -54,10 +54,15 @@ Based on the brainstorm session conducted, it is thought that the user of the pr
 * The forum is a medium where people can share or read people stories on their problems in the particular area 
 *  Major impact _Impulse Spending_ has on the relationships and the life of these people.
 
+***
+
+
 ### Interview Data: Phone-conducted Interview with Allan Converse (GSO at Debtors Anonymous)
 
 Date/Time: September 28 - 9:42am
 D = Dylan, A = Allan.
+
+***
 
 
 D: How long have you been working with Debtors Anonymous?
