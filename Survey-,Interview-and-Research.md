@@ -1,4 +1,3 @@
-# Survey, Interview and Research
 
 # Research
 
