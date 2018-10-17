@@ -3,13 +3,19 @@
 **Puzzle pay survey 1**: https://docs.google.com/forms/d/1mmqjebTvIBXiA2Ffe5LrNsxnL52WF37pXRv_49SsYUk/edit#responses
 
 
-## Summary of the Survey 
+## Summary and insights of the Survey 
+The survey was conducted on the **_19th of September 2018_** where it was responded by 20 people. Based on the survey, it is shown that the respondents are people who are currently in the age of _18 - 23_ that  90% of them are students with the rest 10% are divided into a part-timer and casual. The survey is also points out that Amazon is the mostly used website that people used to shop online. Based on the data, Amazon is our first choice for the online shopping website to be implemented as a model in the flow of Puzzle Pay prototype. Considering that impulsive spending is a bad habit to have, a barrier that is in the form of technology is needed by the people who wants to resolve the issue. One of the barrier is in the form of _Bank Account Realization_. Having the impulse spending infecting people, respondents think that their parents are the main subject that would have an impact because of their habit. Moreover, the people who are in the range of the respondents are mostly still funded by their parents. 
 
 ***
 
 ## Keypoints
+* The respondents mostly in the age of 18-23 who are currently a student, casual or a part-timer
+* Amazon is the website that people mostly used to shop online
+* Bank Account Realization is one of the reason that would stop people to shop unnecessary things
+* The respondents think that people around them will get an impact if they were shopping impulsively especially their parents
 
-### The survey 1 result (ends to 19/9/2018, 20 responses):
+
+### The survey result (ends to 19/9/2018, 20 responses):
 
 ![Imgur](https://i.imgur.com/bYOQQn7.png)
 
@@ -35,13 +41,15 @@
 
 ![Imgur](https://i.imgur.com/j1gf1BP.png)
 
-## Interview Data: Phone-conducted Interview with Allan Converse (GSO at Debtors Anonymous)
+
 
 ## Summary of the Interview
 
 ***
 
 ## Keypoints
+
+### Interview Data: Phone-conducted Interview with Allan Converse (GSO at Debtors Anonymous)
 
 Date/Time: September 28 - 9:42am
 D = Dylan, A = Allan.
