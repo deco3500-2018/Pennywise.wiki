@@ -4,7 +4,7 @@
 
 
 ## Summary and insights of the Survey 
-The survey was conducted on the **_19th of September 2018_** where it was responded by 20 people. Based on the survey, it is shown that the respondents are people who are currently in the age of _18 - 23_ that  90% of them are students with the rest 10% are divided into a part-timer and casual. The survey is also points out that Amazon is the mostly used website that people used to shop online. Based on the data, Amazon is our first choice for the online shopping website to be implemented as a model in the flow of Puzzle Pay prototype. Considering that impulsive spending is a bad habit to have, a barrier that is in the form of technology is needed by the people who wants to resolve the issue. One of the barrier is in the form of _Bank Account Realization_. Having the impulse spending infecting people, respondents think that their parents are the main subject that would have an impact because of their habit. Moreover, the people who are in the range of the respondents are mostly still funded by their parents. 
+The survey was conducted on the **_19th of September 2018_** where it was responded by 20 people. Based on the survey, it is shown that the respondents are people who are currently in the age of **_18 - 23_** that  90% of them are students with the rest 10% are divided into a part-timer and casual. The survey is also points out that Amazon is the mostly used website that people used to shop online. Based on the data, Amazon is our first choice for the online shopping website to be implemented as a model in the flow of Puzzle Pay prototype. Considering that impulsive spending is a bad habit to have, a barrier that is in the form of technology is needed by the people who wants to resolve the issue. One of the barrier is in the form of **_Bank Account Realization_**. Having the impulse spending infecting people, respondents think that their parents are the main subject that would have an impact because of their habit. Moreover, the people who are in the range of the respondents are mostly still funded by their parents. 
 
 ***
 
@@ -45,9 +45,14 @@ The survey was conducted on the **_19th of September 2018_** where it was respon
 
 ## Summary of the Interview
 
+Based on the brainstorm session conducted, it is thought that the user of the product is the person who realize that they have a problem with spending impulsively. In order to get an insight from the person who realize their problem, an interview is conducted with the GSO of _**https://shopping-addiction.supportgroups.com/ **_ (Debtors Anonymous Support Group). Continuing from the previous research method, the type of people that are involved with shopping addiction and compulsive shopping are in the age of 20's to 40's. It is reasonable to pick a user who is in the range of 20's considering the survey and the interview result data and its impact that it has with the _Impulse Spending _ behavior. Moreover, reading a story that is related on targeted user problem is needed, because it acts as a barrier that would prevent them from shopping irresponsibly. 
+
 ***
 
 ## Keypoints
+* Most of the support groups contributor are females either in the age of 20's or 40's.
+* The forum is a medium where people can share or read people stories on their problems in the particular area 
+*  Major impact _Impulse Spending_ has on the relationships and the life of these people.
 
 ### Interview Data: Phone-conducted Interview with Allan Converse (GSO at Debtors Anonymous)
 
@@ -105,4 +110,5 @@ A: Another client, a man this time, was forced to shut down his business and cla
 
 After this I asked him about the stuff that his organisation does to help these people and which point he began talking to me about how their solutions have a heavy foundation in faith and religion. Most of their solutions had to do with repenting and praying which didn't play very well into what we're doing with our project. They also have a list of tools they make use of in their organisation and these were also unhelpful.
 
-But from this interview we managed to uncover some interesting data about the type of people that are involved with shopping addiction and compulsive shopping along with the major impact that it has on the relationships and the life of these people.
+
+***
