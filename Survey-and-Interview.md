@@ -117,7 +117,7 @@ A: Another client, a man this time, was forced to shut down his business and cla
 
 ***
 
-After this I asked him about the stuff that his organisation does to help these people and which point he began talking to me about how their solutions have a heavy foundation in faith and religion. Most of their solutions had to do with repenting and praying which didn't play very well into what we're doing with our project. They also have a list of tools they make use of in their organisation and these were also unhelpful.
+_After this I asked him about the stuff that his organisation does to help these people and which point he began talking to me about how their solutions have a heavy foundation in faith and religion. Most of their solutions had to do with repenting and praying which didn't play very well into what we're doing with our project. They also have a list of tools they make use of in their organisation and these were also unhelpful._
 
 
 ***
