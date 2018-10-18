@@ -81,3 +81,13 @@ Also, the show() function will exclude an AJAX call to send item list and price 
 ~~~~
 
 # Web Application Development
+
+## Google Account Login
+
+## Email
+
+## Game
+
+## Price Compare function
+
+## Style
