@@ -1,11 +1,11 @@
 # Proposal
 [Project Proposal](https://github.com/deco3500-2018/Pennywise/wiki/Proposal)
-# Survey and Interview
-Data
+# Survey, Interview and Research
+[Data](https://github.com/deco3500-2018/Pennywise/wiki/Survey-,Interview-and-Research)
 # Design Process
 [Summary]
-[Prototype Iteration 1]
-[Prototype Iteration 2]
-[Prototype Iteration 3]
+[Prototype Iteration 1](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-1)
+[Prototype Iteration 2](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-2)
+[Prototype Iteration 3](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-3)
 
 
