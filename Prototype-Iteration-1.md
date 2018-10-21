@@ -1,4 +1,11 @@
+# First Stage
+
+In the first stage, after conducting brainstorming session and research about the involvement of social and media attributes towards the product, we came up with a mock-ups where it is developed from the low fidelity prototype to high fidelity prototype. We managed to conduct a user test towards people on our current development status. Through the research and workshops the social attributes that can be added is through the addition of observer of the user, which will lead to social interaction involvement between them. The user will need an observer in order to solves the puzzle and the observer could monitor the user activities by typing their email once they are using the system or while they are signing-up. 
+
 ## Low fidelity prototype
+
+We created the Low-Fidelity prototype on _Balsamiq Mockups_ software. The Low-Fidelity prototype is a fast and cheap way to pointed out the first sketch and the product flow. 
+
 #### Installing Puzzle-Pay extension to Chrome browser
 ![Install Extenstion](https://i.imgur.com/XPQhmxy.png)
 
@@ -35,16 +42,11 @@
 #### User finished the puzzle
 ![Puzzle pay finished](https://i.imgur.com/2vdgj52.png)
 
-### User Testing
-
-**Insights Gained**
-* User understand the flow of the application, but some functionality (E.g: Settings page and storing e-mail) needs further explanation.
-* The application needs a tutorial page that will explain the usage of the application, and how to use it. A help button that consists of explanations is also important.
-* The settings button on the main page is hidden, and not many users can find it. There is also a suggestion to add default Observer's e-mail from the start, and change the button into a word, such as "Set current e-mail as default" and "Delete saved e-mails". 
-* Other suggestion stated that it would be better to not save Observer's e-mail at all, and ask for Observer's e-mail every time they use the application.
-* The "Maybe" feature when the user finished the puzzle is not important, and will probably annoy the observer. 
+ 
 
 ## High fidelity prototype
+
+Follow up the Low-Fidelity prototype, a High-Fidelity prototype is created to support the design attributes that can not be created by the Low-Fidelity Prototype. 
 
 ![e](https://i.imgur.com/OaY8ktA.png)
 
@@ -55,3 +57,12 @@
 ![6](https://i.imgur.com/QiwQOTe.png)
 
 ![41](https://i.imgur.com/kdsCiMO.png)
+
+### User Testing
+
+**Insights Gained**
+* User understand the flow of the application, but some functionality (E.g: Settings page and storing e-mail) needs further explanation.
+* The application needs a tutorial page that will explain the usage of the application, and how to use it. A help button that consists of explanations is also important.
+* The settings button on the main page is hidden, and not many users can find it. There is also a suggestion to add default Observer's e-mail from the start, and change the button into a word, such as "Set current e-mail as default" and "Delete saved e-mails". 
+* Other suggestion stated that it would be better to not save Observer's e-mail at all, and ask for Observer's e-mail every time they use the application.
+* The "Maybe" feature when the user finished the puzzle is not important, and will probably annoy the observer.
