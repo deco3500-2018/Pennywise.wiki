@@ -82,12 +82,55 @@ Also, the show() function will exclude an AJAX call to send item list and price 
 
 # Web Application Development
 
-## Google Account Login
+The web application is developed by using React and Node. Some import components code will explain below.
+
+React Components list:
+- App.jsx
+- Game.jsx
+- Game2.jsx
+- Game3.jsx
+- Homepage.jsx
+- Registe.jsx
+- Routes.jsx
+- Tutorial.jsx
+- Welcome.jsx
+
+## Google login
+Registe.jsx implements google login function by using by using a component calls [react-google-login](https://www.npmjs.com/package/react-google-login).
+
+This component will collect user's Google username as their puzzle pay username. And using it for email function.
+~~~~
+  let postData = {
+      name : res.w3.ig,
+      email : res.w3.U3,
+      token: res.Zi.access_token,
+      pic: res.w3.Paa
+    };
+~~~~
 
 ## Email
 
+The email code can be found in server/index.js
+We using express and nodemailer to implement this function to send html5 email to the observer.
+
+~~~~
+    const htmlEmail = `
+    <h3>Hi ${req.body.email}</h3>
+    <p>${req.body.name} is using Puzzle Pay to control their spending habits, and wants you to help them. Below is their item cart that they want to buy: ${price} ${items}</p>
+    <p>If you agree what they are buying, you can tell them the solution to the puzzle below:</p>
+    <h1>expenses, items, struggle</h1>
+    <p>Thank you,</p>
+      <p>PuzzlePay</p>`
+~~~~
+
+The user name, observer email, item price and item list are all dynamic. They are sent from our plugin or another component by using AJAX and express API.
+
 ## Game
+The games are three simple components using if condition to determine user is right or not.
+~~~~
+if (this.state.useranswer1 == this.state.answer1 && this.state.useranswer2 == this.state.answer2
+    &&this.state.useranswer3 == this.state.answer3) 
+~~~~
 
-## Price Compare function
+When user input all answered right, they will be navigated to end of the puzzle page
 
-## Style
