@@ -1,5 +1,5 @@
-Welcome to the Pennywise wiki!
-Please find our documentation in:
+# Welcome to the Pennywise wiki!
+### Please find our documentation in:
 
 [Proposal](https://github.com/deco3500-2018/Pennywise/wiki/Proposal)
 
