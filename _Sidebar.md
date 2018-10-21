@@ -3,9 +3,9 @@
 # Survey and Interview
 Data
 # Design Process
-Sumarry
-Prototype Iteration 1
-Prototype Iteration 2
-Prototype Iteration 3
+[Summary]
+[Prototype Iteration 1]
+[Prototype Iteration 2]
+[Prototype Iteration 3]
 
 
