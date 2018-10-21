@@ -121,7 +121,13 @@ _After this I asked him about the stuff that his organisation does to help these
 
 
 ***
+
 ## Info-graphic Model
+The info-graphic model is developed based on the research conducted including the addition of features on each design interaction. 
+
+![](https://i.imgur.com/YNV6afo.jpg)
+
+Brainstorming session on analyzing research data and what insights can bring to the product to enhance it
 
 ![](https://preview.ibb.co/bu2GT0/info.png)
 
