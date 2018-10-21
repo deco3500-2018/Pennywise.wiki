@@ -1,6 +1,3 @@
-
-# Research
-
 # Survey
 
 **Survey Link Response**: https://docs.google.com/forms/d/1mmqjebTvIBXiA2Ffe5LrNsxnL52WF37pXRv_49SsYUk/edit#responses
@@ -124,3 +121,8 @@ _After this I asked him about the stuff that his organisation does to help these
 
 
 ***
+## Info-graphic Model
+
+![](https://preview.ibb.co/bu2GT0/info.png)
+
+
