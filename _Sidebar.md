@@ -5,6 +5,7 @@
 # Design Process
 ### [Prototype Iteration 1](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-1)
 ### [Prototype Iteration 2](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-2)
+### [Prototype Iteration 3](https://github.com/deco3500-2018/Pennywise/wiki/Prototype-Iteration-3)
 
 
 
