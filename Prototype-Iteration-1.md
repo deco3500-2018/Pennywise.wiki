@@ -4,7 +4,7 @@ In the first stage, after conducting brainstorming session and research about th
 
 ## Low fidelity prototype
 
-We created the Low-Fidelity prototype on _Balsamiq Mockups_ software. The Low-Fidelity prototype is a fast and cheap way to pointed out the first sketch and the product flow. 
+We created the Low-Fidelity prototype on _Balsamiq Mockups_ software. The Low-Fidelity prototype is a fast and cheap way to point out the first sketch and the product flow. 
 
 #### Installing Puzzle-Pay extension to Chrome browser
 ![Install Extenstion](https://i.imgur.com/XPQhmxy.png)
@@ -60,9 +60,10 @@ Follow up the Low-Fidelity prototype, a High-Fidelity prototype is created to su
 
 ### User Testing
 
-**Insights Gained**
+By using the designs that we have created, we conducted a user testing in order to gain feedbacks and opinions from the targeted user. By using the think aloud protocol to conduct the user testing, we were able to gather information of what cross the user's mind when they are using the application. Before the testing session began, the participants are given a brief explanation of what puzzle pay is about. Throrough the testing session, the tester takes note of the participant actions to be analyzed after the testing session has finished. The participant is also required to say aloud of what they are currently thinking while using the application, and the tester would also take notes of it. This are done to gather more information, in case the participant forgots a point when the testing session ends. After the testing session finishes, an interview will be conducted to the participant. The interview mainly focuses on whether the interface is intuitive for the user or not. The participant are required to explain the functions that exists on the application, and asks for their feedbacks on whether the functions helps them achieve their goal or not. From the testing session that has been conducted, several insights has been gained: 
 * User understand the flow of the application, but some functionality (E.g: Settings page and storing e-mail) needs further explanation.
 * The application needs a tutorial page that will explain the usage of the application, and how to use it. A help button that consists of explanations is also important.
 * The settings button on the main page is hidden, and not many users can find it. There is also a suggestion to add default Observer's e-mail from the start, and change the button into a word, such as "Set current e-mail as default" and "Delete saved e-mails". 
 * Other suggestion stated that it would be better to not save Observer's e-mail at all, and ask for Observer's e-mail every time they use the application.
 * The "Maybe" feature when the user finished the puzzle is not important, and will probably annoy the observer.
+Based on the insights, the current state of prototype is not intuitive enough for the user. To deal with the problem, a tutorial page must be created in order to help the user when they want to get an explanation of a feature. Several text and buttons have to be resized and recolored in order to make them more noticable. Other functionality such as saving observer's email would be deleted, as privacy issues might arose in the future.
