@@ -1,6 +1,6 @@
 ## Second Stage
 
-After conducted additional research through survey and interviews, we managed to develop and refine the previous idea by implementing additional barriers for user such as comparison and story. These barrier is added in order to reflect them on their actions so that the product itself could actually help them in making the decisions. 
+The second stage is developed based on the user testing conducted from the previous design prototype. In this stage we add a tutorial or help page where user can learn how to use the product. 
 
 
 
