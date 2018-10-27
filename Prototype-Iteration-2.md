@@ -39,3 +39,11 @@ After the User manages to retrieve the solution from the Observer. The User need
 #### User Decides Whether They Still Needs The Item or Not
 ![](https://i.imgur.com/aMw0mIE.png)
 At this page, the User needs to decide whether they still need the item or not. If the User decides to buy the items, Puzzle Pay will automatically close and the user can proceed to checkout. But, if the User decides to choose No, Puzzle Pay will automatically close with no further actions.
+
+### User Testing
+We conducted a user testing by using the design files that we created for the current prototype. By creating a flow and redirection upon a click between each pictures of the design, we can emulate a working application. The user testing for this prototype uses the same method and protocol as the previous prototype iteration. By using a think-aloud protocol, and conducting an interview after the testing session is finished, we could gather more important data. The current prototype aims to test the new tutorial feature that was created based on the previous user testing insights. Because our aim is to test the tutorial page, we only give the user a short description of the application before the testing session started. We also wants to know whether the user prefer to input the observer's email everytime they used the application. Based on the user testing that we have conducted, we gained several insights:
+* Most of the Users can easily notice the big question mark button and understand what is the use of the button.
+* The implementation of the tutorial function helps the user understand how to use the application. Upon installing the extensions, some Users skipped the tutorial page. But when they have trouble while using the application, they opened  the tutorial page and read it. 
+* Some Users suggested to change the puzzle solution to words instead of randomly combined characters. 
+* Users prefered to enter the observer email everytime they use Puzzle Pay. An issue of privacy was mentioned if the application stores email without the approval of the owner.
+Based on the insights that we gained, we can see that the implementation of tutorial helps the user when they need help while they are using the application. The tutorial page could be made more attractive as some user tends to skip the tutorial page on the first time.
