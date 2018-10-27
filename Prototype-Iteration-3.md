@@ -1,5 +1,6 @@
 ## Third Stage
 After conducted additional research through survey and interviews, we managed to develop and refine the previous idea by implementing additional barriers for user such as comparison and story. These barrier is added in order to reflect them on their actions so that the product itself could actually help them in making the decisions. 
+![](https://i.imgur.com/cEjCFnd.jpg)
 
 ## Prototype Design Improvement (Low-Fidelity Prototype)
 
