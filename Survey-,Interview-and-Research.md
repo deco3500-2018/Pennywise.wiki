@@ -43,7 +43,7 @@ The survey was conducted on the **_19th of September 2018_** where it was respon
 
 # Interview
 
-**Survey Link Response**: 
+**Shopping Addiction Forum Link**: 
 https://shopping-addiction.supportgroups.com/
 
 
