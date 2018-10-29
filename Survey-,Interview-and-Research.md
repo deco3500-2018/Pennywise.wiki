@@ -1,6 +1,6 @@
 # Survey
 
-**Survey Link Response**: https://docs.google.com/forms/d/1mmqjebTvIBXiA2Ffe5LrNsxnL52WF37pXRv_49SsYUk/edit#responses
+**Google Form Survey Link**: https://docs.google.com/forms/d/1mmqjebTvIBXiA2Ffe5LrNsxnL52WF37pXRv_49SsYUk/edit#responses
 
 
 ## Summary and insights of the Survey 
