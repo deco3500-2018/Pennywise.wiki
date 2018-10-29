@@ -18,8 +18,11 @@ We also decided to implement different difficulty level based on the amount of m
 * $15 - $50 will get Type Words or Image puzzle and level two stories
 * $50 - $100 will get Riddle or Crossword puzzle with normal difficulty and level three stories
 * $100++ will get Riddle or Crossword puzzle with hard difficulty and level four stories. 
+
 [List of stories](https://github.com/deco3500-2018/Pennywise/wiki/Stories-Level)
+
 The difficulty level will also determine the comparison items that the user is going to get. Below is the list of prices that we have gathered
+
 [List of price](https://github.com/deco3500-2018/Pennywise/wiki/Item-Price)
 
 ## Prototype Design Improvement (Low-Fidelity Prototype)
@@ -73,11 +76,19 @@ As we tried to implement the three different stage on this prototype, other basi
 ### Implementation of Comparison stage
 ![](https://i.imgur.com/lQqwDS1.png)
 
-
 ### Implementation of Puzzle stage
 ![](https://i.imgur.com/S7m2LAu.png)
-The puzzle page have the same structure as the previous puzzles. But at the current iteration, we decided to 
 
 ### Implementation of Reminder stage
 ![](https://i.imgur.com/7WFyuQx.png)
+
 ## User Testing
+
+We ran multiple User Testing session to the targeted audience with the high-fidelity prototype that we have designed. The testing sessions are conducted with the participant as the user, and the tester as the buyer. The participants are required to buy an item an finish the application flow. While the participant are buying the item, the participant is required to justify why they need their item to the observer to obtain the solution from the observer. From the user testing that has been conducted, we gathered several insights:
+
+* Most of the participants thinks that the implementation of the CPR stages is effective. Each stages makes them rethink about their decision from different aspects.
+* Participants think that the usage of observer is really helpful, as most of them would not be able to justify their action if the items are unnecesarry. 
+* The addition of comparison stage is pretty good. But some data such as travelling prices might not be suitable, as it might also correlate to impulsive buying.
+* Participants likes the connection between the solution of the puzzle and the story that is revealed on the reminder stage. Because it is difficult for the user to get the solution, the reminder that comes before that strikes hard.
+
+Based on the user testing, we can say that the implementation of the CPR stage is a success as it had achieved its intended goal. Therefore, we decided to implement CPR on the final product.
