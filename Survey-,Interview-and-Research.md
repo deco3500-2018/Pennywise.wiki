@@ -121,13 +121,48 @@ _After this I asked him about the stuff that his organisation does to help these
 
 
 ***
+## Background Research
+
+Through the research we are interested in creating solution for people who suffer a problem in controlling their desire to purchase items impulsively. The team is trying to motivates change on people and change their behaviour in preventing them to be an impulsive buyer. 
+
+
+### Target Audience
+The team choose a person who are in their 20's and having a trouble in shopping impulsively considering the survey and interview method we have conducted. 
+
+### Problem Definition
+To support our understanding towards the problem, we define the terminology that has relation with our product. In order to know what our target audience, we conduct research on the characteristics of impulsive spender and its difference towards the term compulsive spender. 
+
+**Impulse Spender**
+* Impulse spender is a person who possess a personality trait called impulse buying tendency, which means they have a habit of making impulsive purchases
+* Impulse spending is an action of buying product without planning beforehand
+
+**Impulsive vs Compulsive Behaviour**
+It is defined that compulsive buying as irresistible behaviors or desires to shop and spend money on products that lead to bad consequences. This is different from impulse buying in that it suggests the individual has a desire to buy, rather than to actually own the particular product. Impulsive buyers tend to find more reward in the product and a desire for the product itself (Mendenhall, 2014).
+
+**Characteristics of Impulsive Spender**
+* A person who is more social, status-conscious, and image-concerned, therefore buy as a way to look good in the eyes of others
+* A person who tend to experience more anxiety and difficulty controlling their emotions, which may make it harder to resist emotional urges to impulsively spend money
+* A person who tends to experience less happiness, and so may buy as a way to improve their mood
+* Impulse buyers are less likely to consider the consequences of their spending; they just want to have it
+* People who like to shop for fun. They imagine that it can be a lot of fun to go shopping online and imagine owning the products that we like. After experiencing such pleasure of the vicarious ownership, they more likely to buy those products to continue experiencing the pleasure
+* A person who make a purchase that is unplanned
+
+Moreover, it is necessary to understand why impulsive buying is a problem for the people experienced it. Although impulse buying at a certain modest level can be harmless, an excessive level of impulse buying can lead to debt and unhappiness. People who are impulsive buyer tend to make shopping as a way to experience pleasure (addiction).
+
+
+
+After administering background research, the team conduct brainstorming session that is then developed into a graphic where it shows overall data on what is gathered and our proposed solution. 
+
+![](https://i.imgur.com/YNV6afo.jpg)
+
+## Proposed Solution
+
+![](https://i.imgur.com/6ApvBTe.png)
+
 
 ## Info-graphic Model
 The info-graphic model is developed based on the research conducted including the addition of features on each design interaction. 
 
-![](https://i.imgur.com/YNV6afo.jpg)
-
-Brainstorming session on analyzing research data and what insights can bring to the product to enhance it
 
 ![](https://preview.ibb.co/bu2GT0/info.png)
 
